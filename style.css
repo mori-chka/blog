@@ -20,10 +20,11 @@ h1{
 
 h2{
     background:#d4ce8d;
-    padding:1px 12px;
-    font-size:18px;
-    line-height:1.35;
-    font-weight:normal;
+    padding:4px 12px;
+    font-size:20px;
+    font-weight:600;      /* 日付だけ太くする（強すぎるなら 500、もっと強くするなら 700 / bold） */
+    line-height:1.4;
+    color:#111;            /* 本文(#222)よりほんの少しだけ濃くして引き締める */
 }
 
 p{
